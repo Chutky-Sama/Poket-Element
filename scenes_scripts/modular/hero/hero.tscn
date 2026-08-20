@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dldec1lpg0sg1"]
+
+[ext_resource type="Texture2D" uid="uid://dxe16gyr7fk0v" path="res://assets/sprite/p.png" id="1_asb65"]
+[ext_resource type="Script" uid="uid://ds8tti0tfwp8u" path="res://scenes_scripts/modular/hero/hero.gd" id="1_hgb0h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hgb0h"]
+
+[node name="Hero" type="CharacterBody2D" unique_id=522021395]
+script = ExtResource("1_hgb0h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1254009263]
+scale = Vector2(0.06, 0.06)
+texture = ExtResource("1_asb65")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1356089051]
+scale = Vector2(4.35, 4.35)
+shape = SubResource("CircleShape2D_hgb0h")
