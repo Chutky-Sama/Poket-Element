@@ -9,12 +9,12 @@ var inventory = {}
 var destino: Vector2 = Vector2.ZERO   
 
 func _ready():
-	destino = global_position  # Empieza quieto en su posición
+	destino = global_position  
 
 func _input(event):
-	# Detectamos el click izquierdo del mouse
+	
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		destino = get_global_mouse_position()  # Guardamos la posición del click
+		destino = get_global_mouse_position() 
 
 func _physics_process(delta):
 
